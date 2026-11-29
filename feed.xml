@@ -5,7 +5,14 @@
     <link>https://www.imkash.cc/blog.html</link>
     <description>陳誼峰 Kash 的部落格。AI、問題定義、客戶權限與顧問判斷。</description>
     <language>zh-Hant</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:42:18 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:42:30 +0800</lastBuildDate>
+    <item>
+      <title>多一棒，不是多一道把關，是多一次失真</title>
+      <link>https://www.imkash.cc/blog/2026/11/every-handoff-adds-judgment/</link>
+      <guid isPermaLink="true">https://www.imkash.cc/blog/2026/11/every-handoff-adds-judgment/</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0800</pubDate>
+      <description>需求從業務轉給主管、再轉給 PM，每多一棒不一定多一道把關。判斷一棒有沒有價值，不看他有沒有經手，而是看他交出去時加了什麼：補上背景、拿掉做不到的、排好優先順序、說清楚誰拍板。什麼都沒加，那就只是轉寄。</description>
+    </item>
     <item>
       <title>客人付錢，買的不是功能清單，是用上它的那一刻</title>
       <link>https://www.imkash.cc/blog/2026/11/paint-buying-moment-first/</link>
