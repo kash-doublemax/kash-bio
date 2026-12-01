@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Kash Chen — E-commerce &amp; MarTech Portfolio</title>
+<meta name="description" content="E-commerce, MarTech and commercial expansion work by Yi-Fung (Kash) Chen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#102640; --ink-2:#1a3652; --paper:#f7f4ee; --card:#ffffff;
+    --accent:#c95f32; --muted:#5d6b78; --line:rgba(16,38,64,.14); --soft:#eef1f4;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-underline-offset:3px}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;letter-spacing:-.01em;line-height:1.2;margin:0}
+  .eyebrow{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
+
+  /* hero */
+  header.hero{background:var(--ink);color:#fff;padding:72px 0 64px}
+  header.hero h1{font-size:clamp(34px,5vw,54px);max-width:15em}
+  header.hero .lead{font-size:clamp(17px,2vw,20px);color:rgba(255,255,255,.82);max-width:40em;margin:22px 0 0}
+  .meta{margin-top:30px;font-size:14px;color:rgba(255,255,255,.65)}
+  .meta a{color:#fff}
+  .jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+  .jump a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.3);padding:8px 14px;border-radius:999px;font-size:14px}
+  .jump a:hover{border-color:#fff}
+
+  /* thread */
+  section{padding:64px 0;border-bottom:1px solid var(--line)}
+  .thread h2{font-size:clamp(26px,3.2vw,34px);max-width:22em}
+  .thread p.intro{color:var(--muted);max-width:44em;margin:14px 0 0}
+  .timeline{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .timeline li{border-top:3px solid var(--ink);padding:16px 14px 0 0;position:relative}
+  .timeline li::before{content:"";position:absolute;top:-8px;left:0;width:13px;height:13px;border-radius:50%;background:var(--accent)}
+  .timeline .yr{font-weight:700;font-size:14px;color:var(--accent)}
+  .timeline strong{display:block;margin:4px 0;font-size:15.5px}
+  .timeline span{font-size:14px;color:var(--muted);display:block;line-height:1.45}
+
+  /* cases */
+  .case-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}
+  .case-head .tag{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:var(--ink);color:#fff;padding:4px 10px;border-radius:4px}
+  .case h2{font-size:clamp(26px,3.2vw,36px);margin-top:14px}
+  .case .sub{color:var(--muted);margin:10px 0 0;max-width:46em}
+  .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:30px 0}
+  .kpi{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--accent);padding:18px 18px 16px;border-radius:6px}
+  .kpi b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:28px;line-height:1.1}
+  .kpi span{font-size:14px;color:var(--muted);display:block;margin-top:6px;line-height:1.45}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .block h3{font-family:Inter,sans-serif;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin:0 0 8px}
+  .block p{margin:0}
+  .block ul{margin:0;padding-left:1.1em}
+  .block li{margin-bottom:6px}
+  .sub-case{margin-top:44px;padding-top:36px;border-top:1px dashed var(--line)}
+  .sub-case h3.title{font-family:"Source Serif 4",Georgia,serif;font-size:24px;margin:8px 0 6px}
+  .figure{margin:30px 0 30px}
+  .figure img{width:100%;height:auto;display:block;border-radius:6px}
+  .figure figcaption{font-size:13.5px;color:var(--muted);margin-top:8px}
+  .evidence{margin-top:26px;background:var(--soft);border-radius:6px;padding:16px 18px;font-size:14.5px}
+  .evidence strong{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+  .evidence ul{margin:0;padding-left:1.1em}
+  .note{font-size:13px;color:var(--muted);margin-top:10px}
+
+  /* press */
+  .press-list{list-style:none;padding:0;margin:8px 0 0}
+  .press-list li{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+  .press-list .yr{font-weight:700;color:var(--accent);font-size:14px;padding-top:2px}
+  .press-list a{color:var(--ink);font-weight:600;text-decoration:none}
+  .press-list a:hover{text-decoration:underline}
+  .press-list p{margin:4px 0 0;color:var(--muted);font-size:14.5px}
+
+  /* how */
+  .how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+  .how{border-top:2px solid var(--ink);padding-top:16px}
+  .how b{display:block;font-size:17px;margin-bottom:6px}
+  .how p{margin:0;color:var(--muted);font-size:15px}
+  footer{padding:48px 0 64px;color:var(--muted);font-size:14.5px}
+  footer a{color:var(--ink)}
+
+  @media (max-width:820px){
+    .timeline{grid-template-columns:1fr;gap:18px}
+    .timeline li{border-top:0;border-left:3px solid var(--ink);padding:0 0 0 18px}
+    .timeline li::before{top:2px;left:-8px}
+    .kpis,.grid2,.how-grid{grid-template-columns:1fr}
+    header.hero{padding:52px 0 46px}
+    section{padding:48px 0}
+  }
+  @media print{header.hero{background:none;color:var(--ink)}header.hero .lead,.meta{color:var(--ink)}.jump{display:none}section{break-inside:avoid}}
+</style>
+<link rel="alternate" hreflang="zh-Hant" href="zh/">
+<style>.press-list li strong{color:var(--ink)}</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow" style="color:#f0a37f">E-commerce &amp; MarTech Portfolio · Yi-Fung (Kash) Chen</p>
+    <h1>Growing e-commerce businesses with technology, and turning platforms into revenue.</h1>
+    <p class="lead">Selected work across commercial expansion, MarTech and data platforms, and taking ad-tech products to market. Each case lists my role, what I did, the result and where to verify it.</p>
+    <div class="jump">
+      <a href="#growth">01 E-commerce growth</a>
+      <a href="#martech">02 MarTech &amp; data</a>
+      <a href="#gtm">03 Platform go-to-market</a>
+      <a href="#build">04 Product &amp; engineering</a>
+      <a href="#press">In the press</a>
+    </div>
+    <p class="meta">Taipei, Taiwan · <a href="mailto:kash.doublemax@gmail.com">kash.doublemax@gmail.com</a> · <a href="https://www.imkash.cc">imkash.cc</a> · <a href="zh/" lang="zh-Hant">中文版</a></p>
+  </div>
+</header>
+
+<section class="thread">
+  <div class="wrap">
+    <p class="eyebrow">The common thread</p>
+    <h2>Technology is only useful when someone pays for it. I sit between the engineers and the P&amp;L.</h2>
+    <p class="intro">A computer-science background, fifteen years of building ad-tech and MarTech businesses, and full P&amp;L responsibility for an e-commerce-heavy performance business. The platforms changed from ad networks to programmatic buying to customer data platforms; the job stayed the same: package the technology into offers clients buy, and grow the accounts.</p>
+    <ol class="timeline">
+      <li><div class="yr">2012–13</div><strong>Build</strong><span>DoubleMax: web and mobile-social ad networks, 500+ publishers.</span></li>
+      <li><div class="yr">2014–16</div><strong>Launch</strong><span>ADnalyst: exclusive Taiwan distribution of a global DSP.</span></li>
+      <li><div class="yr">2016–22</div><strong>Grow</strong><span>adHub: over USD 6M annual revenue in three years, 30+ e-commerce brands.</span></li>
+      <li><div class="yr">2021–23</div><strong>Integrate</strong><span>dentsuX: full-funnel model across media, MarTech and e-commerce.</span></li>
+      <li><div class="yr">2023–</div><strong>Platform</strong><span>Merkle: first-party data products, CDP and partner ecosystem.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="case" id="growth">
+  <div class="wrap">
+    <div class="case-head"><span class="tag">01 · E-commerce growth</span><span class="note" style="margin:0">adHub · Business Development Director → Vice President (2018) · 2016–2022</span></div>
+    <h2>adHub: a performance business built around e-commerce clients</h2>
+    <p class="sub">adHub grew from an internal concept inside the cacaFly group into an Official Facebook Ad Reseller. I owned its full P&amp;L: revenue, cost and profit.</p>
+
+    <div class="kpis">
+      <div class="kpi"><b>USD 6M+</b><span>Annual revenue within three years (over NTD 200M)</span></div>
+      <div class="kpi"><b>30+</b><span>Apparel and e-commerce brands, plus Taobao and Tmall</span></div>
+      <div class="kpi"><b>13 people</b><span>Operations, sales and planning, each with its own manager</span></div>
+    </div>
+
+    <div class="grid2">
+      <div class="block">
+        <h3>What I did</h3>
+        <ul>
+          <li>Set the market-entry strategy, annual commercial plan and revenue forecasts.</li>
+          <li>Designed one performance operating model: media planning, cross-channel operations, creative optimization, reporting and analytics.</li>
+          <li>Grew accounts from strategy and execution to performance review and upsell, for Philips, Lenovo, Taobao, Tmall, EVA Air and 30+ apparel and e-commerce brands.</li>
+          <li>Built in-house tools: adHub Trader Dashboard on Microsoft Power BI for cross-media reporting, and ACHO, a LINE tool that matches online and offline customer data (2018).</li>
+        </ul>
+      </div>
+      <div class="block">
+        <h3>Result</h3>
+        <ul>
+          <li>Over NTD 200 million (about USD 6 million) annual revenue within three years.</li>
+          <li>2018 Digital Singularity Award, Programmatic Advertising, for the Lenovo Taiwan team.</li>
+          <li>Per a 2021 profile, adHub had served over 2,000 clients and delivered about USD 100 million in ad spend.</li>
+        </ul>
+      </div>
+    </div>
+
+    <figure class="figure">
+      <img src="assets/adhub-launch-2018.jpg" alt="Panel at the adHub 2018 product launch, with ACHO for LINE, ANN and adHub Trader Dashboard on the screen" width="640" height="406" loading="lazy" style="max-width:640px">
+      <figcaption>adHub 2018 product launch: ACHO for LINE, the ANN cross-media solution and adHub Trader Dashboard.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="case" id="martech">
+  <div class="wrap">
+    <div class="case-head"><span class="tag">02 · MarTech &amp; data</span><span class="note" style="margin:0">Merkle Taiwan (dentsu Group) · Principal Consultant / Vice President · 2023–</span></div>
+    <h2>First-party data products, CDP and a partner ecosystem</h2>
+    <p class="sub">I define reference architectures with engineering teams, then package platform and data capabilities into offers that clients and partners can buy repeatedly.</p>
+
+    <div class="kpis">
+      <div class="kpi"><b>~USD 3M</b><span>H2U 2027 advertising revenue target from its new data product</span></div>
+      <div class="kpi"><b>50%+</b><span>Higher list hit rate and email click-through for Chubb Life</span></div>
+      <div class="kpi"><b>SI + AI + MarTech</b><span>Partner ecosystem for co-created, packaged offerings</span></div>
+    </div>
+
+    <div class="grid2">
+      <div class="block">
+        <h3>H2U (Taiwan-listed, Hon Hai Group)</h3>
+        <ul>
+          <li>Lead solution consultant: consolidated requirements, designed a three-layer platform (identity and governance, audience modeling, activation with performance feedback) and led technology and product teams to launch it.</li>
+          <li>Wrote the 2027–2028 board roadmap: six product tiers from audience packages to clean-room matching and data licensing, with stage gates.</li>
+        </ul>
+      </div>
+      <div class="block">
+        <h3>Chubb Life Taiwan</h3>
+        <ul>
+          <li>CDP roadmap from data integration to member segmentation, AI prediction and recommendation models.</li>
+          <li>Ran the CDP vendor selection with scoring and three-year total cost of ownership.</li>
+          <li>Models lifted list hit rate and email click-through rate by more than 50% over the previous approach.</li>
+        </ul>
+      </div>
+      <div class="block">
+        <h3>Partner ecosystem</h3>
+        <p>Built and manage partnerships with system integrators, AI and MarTech vendors and industry bodies, and turned them into packaged service models and co-creation frameworks.</p>
+      </div>
+      <div class="block">
+        <h3>Before Merkle: dentsuX (2021–2023)</h3>
+        <p>As Vice President and Chief Transformation Officer, integrated insights, media, content, MarTech and e-commerce into one full-funnel client-service model for KFC, Warner Bros., Bausch + Lomb, Activision Blizzard and Coach.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="case" id="gtm">
+  <div class="wrap">
+    <div class="case-head"><span class="tag">03 · Platform go-to-market</span><span class="note" style="margin:0">ADnalyst (funP / cacaFly group) · Product Director · 2014–2016</span></div>
+    <h2>Bringing programmatic buying to Taiwan</h2>
+    <p class="sub">ADnalyst became the exclusive Taiwan partner of Sociomantic, a Berlin-founded real-time-bidding demand-side platform, in March 2015.</p>
+
+    <figure class="figure">
+      <img src="assets/sociomantic-launch-2015.jpg" alt="Stage at the 2015 programmatic marketing summit in Taipei, with cacaFly, Sociomantic and ADnalyst logos" width="1024" height="683" loading="lazy">
+      <figcaption>Taiwan launch summit for programmatic buying, co-hosted by cacaFly, Sociomantic and ADnalyst, 2015.</figcaption>
+    </figure>
+
+    <div class="grid2">
+      <div class="block">
+        <h3>What I did</h3>
+        <ul>
+          <li>Sourced RTB products from the US, China, the UK and Germany and launched them in Taiwan.</li>
+          <li>Ran the launch summit and agency roadshows; designed co-selling with cacaFly's sales team.</li>
+          <li>Packaged the technology for e-commerce, such as a retargeting program for a health-and-beauty retailer: about 400 million daily impressions and over 95% reach of Taiwan's internet users.</li>
+          <li>Designed a publisher data-monetization model with revenue sharing for premium magazine titles (2014).</li>
+        </ul>
+      </div>
+      <div class="block">
+        <h3>Result</h3>
+        <ul>
+          <li>Exclusive Taiwan distribution of Sociomantic, announced March 2015.</li>
+          <li>Business developed across e-commerce, banking, airline, travel and education.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="case" id="build">
+  <div class="wrap">
+    <div class="case-head"><span class="tag">04 · Product &amp; engineering</span><span class="note" style="margin:0">DoubleMax · Product Manager (2012) → Product Development Director (2013)</span></div>
+    <h2>Building the ClickForce and MobiForce ad networks</h2>
+    <p class="sub">DoubleMax was a cacaFly–ClickForce joint venture that started as two desks in a shared office. I owned the product from specification to launch.</p>
+
+    <div class="kpis">
+      <div class="kpi"><b>500+</b><span>Independent publisher sites on the platform</span></div>
+      <div class="kpi"><b>~USD 300K</b><span>Annual net profit, reached within about two years</span></div>
+      <div class="kpi"><b>3 engineers</b><span>The team I led to build web and mobile-social platforms</span></div>
+    </div>
+
+    <div class="grid2">
+      <div class="block">
+        <h3>What I built</h3>
+        <ul>
+          <li>Product specifications and manuals for both platforms.</li>
+          <li>Self-service ordering, delivery, reporting and billing for advertisers and publishers; CPM and CPC pricing with eCPM-based delivery.</li>
+          <li>Facebook fan-page post ads, mobile landing pages, retargeting and interest-based targeting.</li>
+        </ul>
+      </div>
+      <div class="block">
+        <h3>Result</h3>
+        <ul>
+          <li>By 2014 ClickForce reached about 900 partner sites and MobiForce about 450 mobile media partners.</li>
+          <li>In October 2014 a Chunghwa Telecom subsidiary announced an equity investment in ClickForce.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="press" id="press">
+  <div class="wrap">
+    <p class="eyebrow">In the press (Chinese)</p>
+    <ul class="press-list">
+      <li><span class="yr">2021</span><div><a href="https://adm.com.tw/article/661faac4fd89780001c22086" target="_blank" rel="noopener">Adm Magazine: appointed Vice President and Chief Transformation Officer at dentsuX Taiwan</a><p>Leading a business unit and the company's transformation.</p></div></li>
+      <li><span class="yr">2021</span><div><a href="https://vocus.cc/article/60ef9ad9fd897800011c135e" target="_blank" rel="noopener">LeadAgileX profile: three new businesses built inside the cacaFly group</a><p>DoubleMax, ADnalyst and adHub.</p></div></li>
+      <li><span class="yr">2018</span><div><a href="https://adm.com.tw/article/661fb3dcfd89780001c28276" target="_blank" rel="noopener">Adm Magazine: adHub launches Trader Dashboard with Microsoft and a LINE customer-data tool</a><p>adHub's 2018 product launch.</p></div></li>
+      <li><span class="yr">2015</span><div><a href="https://technews.tw/2015/03/09/cacafly-funp-dsp-sociomantic/" target="_blank" rel="noopener">TechNews: ADnalyst named exclusive Taiwan distributor of Sociomantic</a><p>The go-to-market case above.</p></div></li>
+      <li><span class="yr">2014</span><div><a href="https://www.bnext.com.tw/article/34155/BN-ARTICLE-34155" target="_blank" rel="noopener">Business Next: Chunghwa Telecom subsidiary invests in ClickForce</a><p>The ad network whose platform DoubleMax built.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Full CV available on request. Client documents stay confidential; I am happy to discuss the approach behind each case. <a href="mailto:kash.doublemax@gmail.com">kash.doublemax@gmail.com</a></p>
+    <p class="note">Figures come from client documents and the public reports cited. USD amounts are approximate, converted at about NTD 31 per USD. The H2U figure is a 2027 target, not booked revenue.</p>
+  </div>
+</footer>
+
+</body>
+</html>

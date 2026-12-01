@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>陳誼峰 Kash Chen｜電商與 MarTech 作品集</title>
+<meta name="description" content="陳誼峰 Kash Chen 的電商、MarTech 與商務拓展代表案例。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#102640; --ink-2:#1a3652; --paper:#f7f4ee; --card:#ffffff;
+    --accent:#c95f32; --muted:#5d6b78; --line:rgba(16,38,64,.14); --soft:#eef1f4;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans TC",Inter,"Microsoft JhengHei",sans-serif;font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-underline-offset:3px}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:"Noto Serif TC","Source Serif 4",serif;font-weight:600;letter-spacing:-.01em;line-height:1.2;margin:0}
+  .eyebrow{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
+
+  /* hero */
+  header.hero{background:var(--ink);color:#fff;padding:72px 0 64px}
+  header.hero h1{font-size:clamp(34px,5vw,54px);max-width:15em}
+  header.hero .lead{font-size:clamp(17px,2vw,20px);color:rgba(255,255,255,.82);max-width:40em;margin:22px 0 0}
+  .meta{margin-top:30px;font-size:14px;color:rgba(255,255,255,.65)}
+  .meta a{color:#fff}
+  .jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+  .jump a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.3);padding:8px 14px;border-radius:999px;font-size:14px}
+  .jump a:hover{border-color:#fff}
+
+  /* thread */
+  section{padding:64px 0;border-bottom:1px solid var(--line)}
+  .thread h2{font-size:clamp(26px,3.2vw,34px);max-width:22em}
+  .thread p.intro{color:var(--muted);max-width:44em;margin:14px 0 0}
+  .timeline{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .timeline li{border-top:3px solid var(--ink);padding:16px 14px 0 0;position:relative}
+  .timeline li::before{content:"";position:absolute;top:-8px;left:0;width:13px;height:13px;border-radius:50%;background:var(--accent)}
+  .timeline .yr{font-weight:700;font-size:14px;color:var(--accent)}
+  .timeline strong{display:block;margin:4px 0;font-size:15.5px}
+  .timeline span{font-size:14px;color:var(--muted);display:block;line-height:1.45}
+
+  /* cases */
+  .case-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}
+  .case-head .tag{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:var(--ink);color:#fff;padding:4px 10px;border-radius:4px}
+  .case h2{font-size:clamp(26px,3.2vw,36px);margin-top:14px}
+  .case .sub{color:var(--muted);margin:10px 0 0;max-width:46em}
+  .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:30px 0}
+  .kpi{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--accent);padding:18px 18px 16px;border-radius:6px}
+  .kpi b{display:block;font-family:"Noto Serif TC","Source Serif 4",serif;font-size:28px;line-height:1.1}
+  .kpi span{font-size:14px;color:var(--muted);display:block;margin-top:6px;line-height:1.45}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .block h3{font-family:"Noto Sans TC",Inter,sans-serif;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin:0 0 8px}
+  .block p{margin:0}
+  .block ul{margin:0;padding-left:1.1em}
+  .block li{margin-bottom:6px}
+  .sub-case{margin-top:44px;padding-top:36px;border-top:1px dashed var(--line)}
+  .sub-case h3.title{font-family:"Noto Serif TC","Source Serif 4",serif;font-size:24px;margin:8px 0 6px}
+  .figure{margin:30px 0 30px}
+  .figure img{width:100%;height:auto;display:block;border-radius:6px}
+  .figure figcaption{font-size:13.5px;color:var(--muted);margin-top:8px}
+  .evidence{margin-top:26px;background:var(--soft);border-radius:6px;padding:16px 18px;font-size:14.5px}
+  .evidence strong{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+  .evidence ul{margin:0;padding-left:1.1em}
+  .note{font-size:13px;color:var(--muted);margin-top:10px}
+
+  /* press */
+  .press-list{list-style:none;padding:0;margin:8px 0 0}
+  .press-list li{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+  .press-list .yr{font-weight:700;color:var(--accent);font-size:14px;padding-top:2px}
+  .press-list a{color:var(--ink);font-weight:600;text-decoration:none}
+  .press-list a:hover{text-decoration:underline}
+  .press-list p{margin:4px 0 0;color:var(--muted);font-size:14.5px}
+
+  /* how */
+  .how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+  .how{border-top:2px solid var(--ink);padding-top:16px}
+  .how b{display:block;font-size:17px;margin-bottom:6px}
+  .how p{margin:0;color:var(--muted);font-size:15px}
+  footer{padding:48px 0 64px;color:var(--muted);font-size:14.5px}
+  footer a{color:var(--ink)}
+
+  @media (max-width:820px){
+    .timeline{grid-template-columns:1fr;gap:18px}
+    .timeline li{border-top:0;border-left:3px solid var(--ink);padding:0 0 0 18px}
+    .timeline li::before{top:2px;left:-8px}
+    .kpis,.grid2,.how-grid{grid-template-columns:1fr}
+    header.hero{padding:52px 0 46px}
+    section{padding:48px 0}
+  }
+  @media print{header.hero{background:none;color:var(--ink)}header.hero .lead,.meta{color:var(--ink)}.jump{display:none}section{break-inside:avoid}}
+</style>
+<link rel="alternate" hreflang="en" href="../">
+<style>.press-list li strong{color:var(--ink)}</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow" style="color:#f0a37f">電商與 MarTech 作品集 · 陳誼峰 Kash Chen</p>
+    <h1>用技術把電商事業做大，把平台變成營收。</h1>
+    <p class="lead">這裡整理我在商務拓展、MarTech 與數據平台、廣告科技產品上市三方面的代表案例。每個案例都寫明我的角色、做法、結果與可查證的出處。</p>
+    <div class="jump">
+      <a href="#growth">01 電商成長</a>
+      <a href="#martech">02 MarTech 與數據</a>
+      <a href="#gtm">03 平台上市</a>
+      <a href="#build">04 產品與工程</a>
+      <a href="#press">媒體報導</a>
+    </div>
+    <p class="meta">台北 · <a href="mailto:kash.doublemax@gmail.com">kash.doublemax@gmail.com</a> · <a href="https://www.imkash.cc">imkash.cc</a> · <a href="../" lang="en">English</a></p>
+  </div>
+</header>
+
+<section class="thread">
+  <div class="wrap">
+    <p class="eyebrow">一條主線</p>
+    <h2>技術要有人付錢才有價值。我站在工程團隊和損益表之間。</h2>
+    <p class="intro">資訊工程背景，十五年建立廣告科技與 MarTech 事業的經驗，並對一個以電商客戶為主的成效行銷事業負完整損益。平台從廣告聯播網、程序化購買走到顧客數據平台；工作始終一樣：把技術包裝成客戶會買的方案，並把客戶經營大。</p>
+    <ol class="timeline">
+      <li><div class="yr">2012–13</div><strong>建置</strong><span>DoubleMax：網站與行動社群廣告聯播網，500+ 網站主。</span></li>
+      <li><div class="yr">2014–16</div><strong>上市</strong><span>ADnalyst：取得國際 DSP 台灣獨家代理。</span></li>
+      <li><div class="yr">2016–22</div><strong>成長</strong><span>adHub：三年內年營收超過新台幣 2 億，服務 30+ 電商品牌。</span></li>
+      <li><div class="yr">2021–23</div><strong>整合</strong><span>dentsuX：整合媒體、MarTech 與電商的全漏斗服務。</span></li>
+      <li><div class="yr">2023–</div><strong>平台</strong><span>Merkle：第一方數據產品、CDP 與夥伴生態系。</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="case" id="growth">
+  <div class="wrap">
+    <div class="case-head"><span class="tag">01 · 電商成長</span><span class="note" style="margin:0">adHub 經緯廣告科技 · 事業發展總監 → 副總經理（2018）· 2016–2022</span></div>
+    <h2>adHub：以電商客戶為核心的成效行銷事業</h2>
+    <p class="sub">adHub 從 cacaFly 集團內部構想，發展為 Facebook 官方廣告代理商。我對事業的營收、成本與利潤負完整責任。</p>
+
+    <div class="kpis">
+      <div class="kpi"><b>2 億+</b><span>三年內達到的年營收（新台幣）</span></div>
+      <div class="kpi"><b>30+</b><span>服飾與電商品牌，另含淘寶、天貓</span></div>
+      <div class="kpi"><b>13 人</b><span>操作、業務、PM 企劃三個部門，各有主管</span></div>
+    </div>
+
+    <div class="grid2">
+      <div class="block">
+        <h3>我做了什麼</h3>
+        <ul>
+          <li>訂定市場進入策略、年度商務計畫與營收預測。</li>
+          <li>設計整合的成效行銷營運模式：媒體企劃、跨渠道操作、素材優化、報表與數據分析。</li>
+          <li>從策略、執行到成效檢討與加購，經營飛利浦、聯想、淘寶、天貓、長榮航空及 30 家以上服飾電商。</li>
+          <li>開發自有工具：以 Microsoft Power BI 建置的跨媒體報表 adHub Trader Dashboard，以及媒合線上線下顧客資料的 LINE 工具 ACHO（2018）。</li>
+        </ul>
+      </div>
+      <div class="block">
+        <h3>結果</h3>
+        <ul>
+          <li>三年內年營收超過新台幣 2 億。</li>
+          <li>帶領聯想台灣團隊獲 2018 數位奇點獎程序化廣告金獎。</li>
+          <li>依 2021 年專訪，經緯累計服務超過 2,000 家客戶、廣告投遞逾新台幣 30 億元。</li>
+        </ul>
+      </div>
+    </div>
+
+    <figure class="figure">
+      <img src="../assets/adhub-launch-2018.jpg" alt="adHub 2018 年產品發表會座談" width="640" height="406" loading="lazy" style="max-width:640px">
+      <figcaption>adHub 2018 年產品發表會：ACHO for LINE、ANN 全媒體解決方案與 adHub Trader Dashboard。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="case" id="martech">
+  <div class="wrap">
+    <div class="case-head"><span class="tag">02 · MarTech 與數據</span><span class="note" style="margin:0">美庫爾 Merkle Taiwan（電通集團）· 首席顧問／副總經理 · 2023–</span></div>
+    <h2>第一方數據產品、CDP 與夥伴生態系</h2>
+    <p class="sub">我和工程團隊一起定義參考架構，再把平台與數據能力包裝成客戶和夥伴可以重複購買的方案。</p>
+
+    <div class="kpis">
+      <div class="kpi"><b>1 億</b><span>H2U 新數據產品的 2027 年廣告營收目標（新台幣）</span></div>
+      <div class="kpi"><b>50%+</b><span>安達人壽名單命中率與 EDM 點擊率提升</span></div>
+      <div class="kpi"><b>SI＋AI＋MarTech</b><span>共創套裝方案的夥伴生態系</span></div>
+    </div>
+
+    <div class="grid2">
+      <div class="block">
+        <h3>H2U 永悅健康（上市公司，鴻海集團）</h3>
+        <ul>
+          <li>解決方案總顧問：整合需求，設計三層平台（身分識別與治理、受眾建模、投放與成效回寫），並統籌技術與產品團隊上線。</li>
+          <li>撰寫董事會 2027–2028 路線圖：從受眾包到數據無塵室比對、數據授權共六個產品層級，並設階段關卡。</li>
+        </ul>
+      </div>
+      <div class="block">
+        <h3>安達人壽</h3>
+        <ul>
+          <li>CDP 路線圖：從數據整合、會員分群到 AI 預測與推薦模型。</li>
+          <li>主導 CDP 廠商選型：評分並試算三年總持有成本。</li>
+          <li>模型使名單命中率與 EDM 點擊率較原作法提升 50% 以上。</li>
+        </ul>
+      </div>
+      <div class="block">
+        <h3>夥伴生態系</h3>
+        <p>建立並經營與系統整合商、AI 與 MarTech 廠商、產業協會的合作，轉化為套裝服務模式與共創框架。</p>
+      </div>
+      <div class="block">
+        <h3>Merkle 之前：dentsuX（2021–2023）</h3>
+        <p>擔任副總經理兼營運轉型長，為 KFC、華納兄弟、博士倫、動視暴雪、Coach 等客戶，把洞察、媒體、內容、MarTech 與電商整合為全漏斗服務模式。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="case" id="gtm">
+  <div class="wrap">
+    <div class="case-head"><span class="tag">03 · 平台上市</span><span class="note" style="margin:0">群洋數位 ADnalyst（funP／cacaFly 集團）· 產品總監 · 2014–2016</span></div>
+    <h2>把程序化購買帶進台灣</h2>
+    <p class="sub">群洋數位於 2015 年 3 月取得 Sociomantic 台灣獨家代理。Sociomantic 創立於柏林，是即時競價（RTB）需求方平台。</p>
+
+    <figure class="figure">
+      <img src="../assets/sociomantic-launch-2015.jpg" alt="2015 年程序化購買行銷高峰會現場" width="1024" height="683" loading="lazy">
+      <figcaption>2015 年程序化購買大趨勢行銷高峰會，由 cacaFly、Sociomantic 與群洋數位共同舉辦。</figcaption>
+    </figure>
+
+    <div class="grid2">
+      <div class="block">
+        <h3>我做了什麼</h3>
+        <ul>
+          <li>從美國、中國、英國、德國引進 RTB 產品並在台上市。</li>
+          <li>籌辦發表會與代理商路演，設計與 cacaFly 業務團隊的協同銷售模式。</li>
+          <li>為電商包裝方案，例如為健康美妝零售商設計再行銷方案：每日約 4 億次曝光，覆蓋台灣 95% 以上網路使用者。</li>
+          <li>2014 年為精品雜誌媒體設計含分潤的數據變現模式。</li>
+        </ul>
+      </div>
+      <div class="block">
+        <h3>結果</h3>
+        <ul>
+          <li>2015 年 3 月宣布取得 Sociomantic 台灣獨家代理。</li>
+          <li>業務拓展至電商、銀行、航空、旅遊與教育產業。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="case" id="build">
+  <div class="wrap">
+    <div class="case-head"><span class="tag">04 · 產品與工程</span><span class="note" style="margin:0">喆立科技 DoubleMax · 產品經理（2012）→ 產品開發總監（2013）</span></div>
+    <h2>建置 ClickForce 與 MobiForce 廣告聯播平台</h2>
+    <p class="sub">喆立科技由 cacaFly 與域動行銷（ClickForce）合資成立，一開始只有共用辦公室裡的兩張桌子。我負責產品從規格到上線。</p>
+
+    <div class="kpis">
+      <div class="kpi"><b>500+</b><span>平台上的獨立網站主</span></div>
+      <div class="kpi"><b>近千萬</b><span>年淨利（新台幣），約兩年內達成</span></div>
+      <div class="kpi"><b>3 人</b><span>我帶領的工程團隊，建置網站與行動社群平台</span></div>
+    </div>
+
+    <div class="grid2">
+      <div class="block">
+        <h3>我做了什麼</h3>
+        <ul>
+          <li>撰寫兩個平台的產品規格書與操作手冊。</li>
+          <li>廣告主與網站主自助下單、投遞、報表與請款；CPM／CPC 計價搭配 eCPM 投遞邏輯。</li>
+          <li>Facebook 粉絲團貼文廣告、行動登陸頁、再行銷與興趣定向。</li>
+        </ul>
+      </div>
+      <div class="block">
+        <h3>結果</h3>
+        <ul>
+          <li>2014 年 ClickForce 合作網站約 900 個，MobiForce 合作行動媒體約 450 家。</li>
+          <li>2014 年 10 月，中華電信子公司宣布入股域動行銷。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="press" id="press">
+  <div class="wrap">
+    <p class="eyebrow">媒體報導</p>
+    <ul class="press-list">
+      <li><span class="yr">2021</span><div><a href="https://adm.com.tw/article/661faac4fd89780001c22086" target="_blank" rel="noopener">廣告雜誌：貝立德邀請陳誼峰任副總經理兼營運轉型長</a><p>帶領營業本部並推動公司轉型。</p></div></li>
+      <li><span class="yr">2021</span><div><a href="https://vocus.cc/article/60ef9ad9fd897800011c135e" target="_blank" rel="noopener">LeadAgileX 專訪：陳誼峰操盤數位創新</a><p>在雲沛集團內建立喆立、群洋、經緯三個新事業。</p></div></li>
+      <li><span class="yr">2018</span><div><a href="https://adm.com.tw/article/661fb3dcfd89780001c28276" target="_blank" rel="noopener">廣告雜誌：攜手微軟、活用 LINE 平台，adHub 經緯廣告科技打造行銷新利器</a><p>adHub 2018 年產品發表。</p></div></li>
+      <li><span class="yr">2015</span><div><a href="https://technews.tw/2015/03/09/cacafly-funp-dsp-sociomantic/" target="_blank" rel="noopener">科技新報：群洋數位獨家代理 DSP 平台 Sociomantic</a><p>即上方平台上市案例。</p></div></li>
+      <li><span class="yr">2014</span><div><a href="https://www.bnext.com.tw/article/34155/BN-ARTICLE-34155" target="_blank" rel="noopener">數位時代：中華電信子公司入股域動行銷</a><p>喆立科技為其建置平台的廣告聯播網。</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>完整履歷可另行提供。客戶文件維持機密，歡迎就各案例的做法進一步交流。<a href="mailto:kash.doublemax@gmail.com">kash.doublemax@gmail.com</a></p>
+    <p class="note">數字取自客戶文件與上方引用的公開報導。H2U 營收數字為 2027 年目標，並非已簽訂營收。</p>
+  </div>
+</footer>
+
+</body>
+</html>
