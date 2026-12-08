@@ -16,6 +16,7 @@
 
 ## 部落格文章
 
+- [你不在場的那通背景查核，早就替你打分了](https://www.imkash.cc/blog/2026/12/background-check-scores-you-already/)
 - [平常沒存過好印象，第一次提醒就像找碴](https://www.imkash.cc/blog/2026/12/trust-balance-before-feedback/)
 - [找別部門幫忙，先把對方能直接轉寄的信寫好](https://www.imkash.cc/blog/2026/12/write-the-forwardable-email-first/)
 - [需求訪談先別找答案，先把問題換三種問法](https://www.imkash.cc/blog/2026/12/reframe-the-question-three-ways/)
