@@ -5,7 +5,14 @@
     <link>https://www.imkash.cc/blog.html</link>
     <description>陳誼峰 Kash 的部落格。AI、問題定義、客戶權限與顧問判斷。</description>
     <language>zh-Hant</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:49:56 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:50:12 +0800</lastBuildDate>
+    <item>
+      <title>顧問與 PM 需求訪談：如何交叉驗證，不被客戶一句話帶著跑</title>
+      <link>https://www.imkash.cc/blog/2026/12/three-clues-before-writing-requirement/</link>
+      <guid isPermaLink="true">https://www.imkash.cc/blog/2026/12/three-clues-before-writing-requirement/</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0800</pubDate>
+      <description>客戶一句話只是線索，不是需求。至少要有數據、流程、其他人的說法三條線索指向同一處，才寫進需求；對不上的先標「待澄清」，回頭追問客戶，不要自己補答案。</description>
+    </item>
     <item>
       <title>職涯轉換怕冒險？先畫出你真正怕的是哪一種風險</title>
       <link>https://www.imkash.cc/blog/2026/12/map-which-risks-you-fear/</link>
