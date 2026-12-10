@@ -16,6 +16,7 @@
 
 ## 部落格文章
 
+- [年底調薪談判：把一年的工作整理成交付清單，談出你的價值](https://www.imkash.cc/blog/2026/12/salary-talk-bring-delivery-list/)
 - [顧問與 PM 需求訪談：如何交叉驗證，不被客戶一句話帶著跑](https://www.imkash.cc/blog/2026/12/three-clues-before-writing-requirement/)
 - [職涯轉換怕冒險？先畫出你真正怕的是哪一種風險](https://www.imkash.cc/blog/2026/12/map-which-risks-you-fear/)
 - [跨部門推不動？先算清楚對方的得失，交辦才會有人動](https://www.imkash.cc/blog/2026/12/count-their-gains-and-costs/)
