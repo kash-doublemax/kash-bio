@@ -16,6 +16,7 @@
 
 ## 部落格文章
 
+- [顧問、PM 需求訪談必看：客戶前後說法矛盾時，怎麼問出真正的需求](https://www.imkash.cc/blog/2026/12/when-clients-contradict-themselves/)
 - [主管開會必看：為什麼一句「怎麼只有你有意見」，會讓團隊不再提問題](https://www.imkash.cc/blog/2026/12/why-only-you-silences-team/)
 - [職涯卡關必看：還在成長的工作，怎麼判斷方向有沒有選對](https://www.imkash.cc/blog/2026/12/still-learning-not-right-job/)
 - [換部門、接新領域必看：如何把聽不懂的事，整理成帶得走的工作手冊](https://www.imkash.cc/blog/2026/12/unknowns-list-becomes-your-handbook/)
