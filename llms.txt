@@ -16,6 +16,7 @@
 
 ## 部落格文章
 
+- [導入 AI 必看：把使用次數當 KPI，為什麼只會逼出假裝會用，主管該改看什麼](https://www.imkash.cc/blog/2026/12/measure-ai-by-quality-not-usage/)
 - [主管必看：員工為什麼願意把公司當自己的，關鍵是工作合適與回報公平，不是要求](https://www.imkash.cc/blog/2026/12/ownership-is-earned-not-demanded/)
 - [顧問、PM、主管必看：問題總在同一處卡住，為什麼再努力也沒用，該先改的是流程](https://www.imkash.cc/blog/2026/12/change-the-system-not-the-effort/)
 - [顧問、PM 必看：忙了一整年卻沒變強，怎麼用覆盤把經驗留成可查的清單](https://www.imkash.cc/blog/2026/12/busy-is-not-progress-review-log/)
