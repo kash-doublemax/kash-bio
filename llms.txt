@@ -16,6 +16,7 @@
 
 ## 部落格文章
 
+- [業務主管與顧問必看：跟老闆、大客戶開會，為什麼要在一開頭主動要回饋](https://www.imkash.cc/blog/2026/12/ask-for-feedback-first/)
 - [年前想轉職必看：被問「你在做什麼」，為什麼別念職稱，要改成一句對方接得下去的話](https://www.imkash.cc/blog/2026/12/what-you-do-in-one-line/)
 - [資深工作者必看：尾牙、季會遇到大老闆，為什麼先判斷他想講還是想聽，再決定怎麼搭話](https://www.imkash.cc/blog/2026/12/boss-wants-to-talk-or-listen/)
 - [導入 AI 必看：把使用次數當 KPI，為什麼只會逼出假裝會用，主管該改看什麼](https://www.imkash.cc/blog/2026/12/measure-ai-by-quality-not-usage/)
