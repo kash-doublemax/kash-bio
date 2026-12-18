@@ -1170,6 +1170,36 @@ td { color: var(--body); }
 .blog-item {
   text-align: center;
 }
+.blog-item[hidden] { display: none; }
+
+/* 部落格列表分頁 */
+.blog-pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin: 88px 0 24px;
+  font-family: var(--font-display);
+}
+.blog-pager[hidden] { display: none; }
+.blog-pager a,
+.blog-pager span {
+  min-width: 44px;
+  height: 44px;
+  padding: 0 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  font-size: 16px;
+  color: var(--ink);
+  text-decoration: none;
+}
+.blog-pager a { border: 1px solid var(--hairline); }
+.blog-pager a:hover { border-color: var(--primary); color: var(--primary); }
+.blog-pager .is-current { background: var(--ink); color: var(--on-dark); }
+.blog-pager__gap { color: var(--muted); min-width: 24px; padding: 0; }
 
 .blog-item__visual {
   display: block;

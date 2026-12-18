@@ -1,5 +1,9 @@
 # 開發工作紀錄 Worklog
 
+## 2026-12-18
+
+部落格列表分頁：`blog.html` 每頁 8 篇，網址 `?page=N`，列表下方加頁碼列（上一頁／頁碼／下一頁，頁數多時中間以 … 省略）。分頁在前端處理，所有文章仍在同一份 HTML（沒有 JS 時全部顯示）；新增文章照舊在列表最上方貼 `<article class="blog-item">`，頁數自動重算。列表圖片全部加 `loading="lazy"`，只下載目前頁的圖。**日更上站新增列表 `<img>` 時請一併寫 `loading="lazy" decoding="async"`**，否則該篇的圖會在每一頁都被下載。頁碼樣式在 `assets/style.css`，blog.html 的 CSS 版本號改為 `v=20261218a`。
+
 ## 2026-12-17
 
 日更工頭上站：`blog/2026/12/first-doubt-then-market-check/`，來源 `cases/2026-12-17/09-HMN02-接題`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
