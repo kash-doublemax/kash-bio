@@ -2310,9 +2310,9 @@
   </footer>
 
   <script>
-  // 部落格列表分頁：每頁 8 篇，網址 ?page=N；沒有 JS 時顯示全部
+  // 部落格列表分頁：每頁 12 篇（3 欄、2 欄、1 欄都排滿），網址 ?page=N；沒有 JS 時顯示全部
   (function () {
-    var PER = 8;
+    var PER = 12;
     var grid = document.querySelector('.blog-masonry');
     var pager = document.querySelector('.blog-pager');
     if (!grid || !pager) return;
