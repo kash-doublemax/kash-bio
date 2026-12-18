@@ -2,6 +2,8 @@
 
 ## 2026-12-18
 
+新增課程作品集 `/consultative-selling/`（中文，noindex，不進 sitemap）：顧問式銷售課程系列的課程架構、一日工作坊實跑結果、實跑後改版與方法工具，版型沿用 `/coo/`。原始檔在 Kash_Consulting_OS `cases/kash-cv-2026-09/outputs/consultative-selling/`，事實來源為 `cases/consultant-training-design-2026-09/`（AAR 與實跑回饋原話）。照片沿用活動剪影頁已公開的兩張。
+
 部落格列表分頁：`blog.html` 每頁 12 篇（原訂 8 篇，3 欄時最後一列缺一格，改為 3 與 2 的公倍數；寬螢幕 3×4、中寬 2×6、手機 1 欄），網址 `?page=N`，列表下方加頁碼列（上一頁／頁碼／下一頁，頁數多時中間以 … 省略）。分頁在前端處理，所有文章仍在同一份 HTML（沒有 JS 時全部顯示）；新增文章照舊在列表最上方貼 `<article class="blog-item">`，頁數自動重算。列表圖片全部加 `loading="lazy"`，只下載目前頁的圖。**日更上站新增列表 `<img>` 時請一併寫 `loading="lazy" decoding="async"`**，否則該篇的圖會在每一頁都被下載。頁碼樣式在 `assets/style.css`，blog.html 的 CSS 版本號改為 `v=20261218a`。
 
 ## 2026-12-17
