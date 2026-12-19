@@ -16,6 +16,7 @@
 
 ## 部落格文章
 
+- [業務主管必看：面試只問標準題，為什麼總是看走眼](https://www.imkash.cc/blog/2026/12/three-scenarios-beat-interview-scripts/)
 - [業務主管必看：客戶一直說還在評估，為什麼補再多數據還是推不動](https://www.imkash.cc/blog/2026/12/ask-what-failure-client-fears/)
 - [事業經營主管必看：AI 代理下班還在跑，為什麼要先裝上計費錶與模型分級](https://www.imkash.cc/blog/2026/12/ai-agent-meter-and-tiers/)
 - [事業經營主管必看：AI 代理的紅線為什麼不能全推給 IT 寫](https://www.imkash.cc/blog/2026/12/business-writes-ai-agent-rules/)
