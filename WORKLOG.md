@@ -2,6 +2,8 @@
 
 ## 2026-12-19
 
+日更工頭上站：`blog/2026/12/self-reliant-managers-fear-authority/`，來源 `cases/2026-12-18/08-習慣自己扛的主管最不敢用職權`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
+
 日更工頭上站：`blog/2026/12/turn-yearly-goals-into-experiments/`，來源 `cases/2026-12-18/06-明年目標先改成三個小實驗`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
 
 日更工頭上站：`blog/2026/12/three-scenarios-beat-interview-scripts/`，來源 `cases/2026-12-18/05-面試別只問標準題改用三個情境看人`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
