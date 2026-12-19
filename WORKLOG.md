@@ -1,5 +1,9 @@
 # 開發工作紀錄 Worklog
 
+## 2026-12-19
+
+日更工頭上站：`blog/2026/12/business-writes-ai-agent-rules/`，來源 `cases/2026-12-18/01-AI代理紅線別全推給IT`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
+
 ## 2026-12-18
 
 新增課程作品集 `/consultative-selling/`（中文，noindex，不進 sitemap）：顧問式銷售課程系列的課程架構、一日工作坊實跑結果、實跑後改版與方法工具，版型沿用 `/coo/`。原始檔在 Kash_Consulting_OS `cases/kash-cv-2026-09/outputs/consultative-selling/`，事實來源為 `cases/consultant-training-design-2026-09/`（AAR 與實跑回饋原話）。照片沿用活動剪影頁已公開的兩張。

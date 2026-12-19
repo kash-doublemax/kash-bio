@@ -5,7 +5,14 @@
     <link>https://www.imkash.cc/blog.html</link>
     <description>陳誼峰 Kash 的部落格。AI、問題定義、客戶權限與顧問判斷。</description>
     <language>zh-Hant</language>
-    <lastBuildDate>Thu, 17 Dec 2026 23:25:32 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:10:51 +0800</lastBuildDate>
+    <item>
+      <title>事業經營主管必看：AI 代理的紅線為什麼不能全推給 IT 寫</title>
+      <link>https://www.imkash.cc/blog/2026/12/business-writes-ai-agent-rules/</link>
+      <guid isPermaLink="true">https://www.imkash.cc/blog/2026/12/business-writes-ai-agent-rules/</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0800</pubDate>
+      <description>AI 代理的紅線丟給 IT 寫，出事時誰都講不清楚。業務與營運主管先用白話寫清操作範圍與例外，IT 再做技術護欄，並用可解釋日誌驗收。</description>
+    </item>
     <item>
       <title>顧問與事業經營主管必看：接到一個前景不明的新題目，為什麼先懷疑，再去研究市場</title>
       <link>https://www.imkash.cc/blog/2026/12/first-doubt-then-market-check/</link>

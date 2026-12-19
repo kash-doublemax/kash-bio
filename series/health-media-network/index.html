@@ -6,7 +6,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;500&family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/style.css?v=20261108b">
+  <link rel="stylesheet" href="/assets/style.css?v=20261218a">
   <link rel="alternate" type="application/rss+xml" title="陳誼峰 Kash 部落格" href="https://www.imkash.cc/feed.xml">
   <title>健康媒體聯播網專案系列｜陳誼峰 Kash</title>
   <meta name="description" content="健康媒體聯播網專案系列：系列文章列表。">
@@ -122,6 +122,64 @@
     </div>
   </footer>
 
+  <script>
+  // 部落格列表分頁：每頁 12 篇（3 欄、2 欄、1 欄都排滿），網址 ?page=N；沒有 JS 時顯示全部
+  (function () {
+    var PER = 12;
+    var grid = document.querySelector('.blog-masonry');
+    var pager = document.querySelector('.blog-pager');
+    if (!grid || !pager) return;
+    var items = Array.prototype.slice.call(grid.querySelectorAll('.blog-item'));
+    var total = Math.ceil(items.length / PER);
+    if (total <= 1) return;
+    var cur = parseInt(new URLSearchParams(location.search).get('page'), 10) || 1;
+    if (cur < 1) cur = 1;
+    if (cur > total) cur = total;
+    items.forEach(function (el, i) {
+      el.hidden = Math.floor(i / PER) + 1 !== cur;
+    });
+    // 目前頁的前三張圖直接載入，其餘維持 lazy
+    items.slice((cur - 1) * PER, (cur - 1) * PER + 3).forEach(function (el) {
+      var img = el.querySelector('img');
+      if (img) img.loading = 'eager';
+    });
+    function href(n) { return n === 1 ? 'blog.html' : 'blog.html?page=' + n; }
+    function link(n, label, cls, aria) {
+      var a = document.createElement('a');
+      a.href = href(n);
+      a.textContent = label;
+      a.className = cls;
+      if (aria) a.setAttribute('aria-label', aria);
+      return a;
+    }
+    // 頁碼：第一頁、最後一頁、目前頁前後兩頁，其餘以 … 表示
+    var pages = [];
+    for (var n = 1; n <= total; n++) {
+      if (n === 1 || n === total || Math.abs(n - cur) <= 2) pages.push(n);
+      else if (pages[pages.length - 1] !== '…') pages.push('…');
+    }
+    if (cur > 1) pager.appendChild(link(cur - 1, '上一頁', 'blog-pager__step', null));
+    pages.forEach(function (n) {
+      if (n === '…') {
+        var s = document.createElement('span');
+        s.className = 'blog-pager__gap';
+        s.textContent = '…';
+        pager.appendChild(s);
+      } else if (n === cur) {
+        var c = document.createElement('span');
+        c.className = 'blog-pager__num is-current';
+        c.setAttribute('aria-current', 'page');
+        c.textContent = n;
+        pager.appendChild(c);
+      } else {
+        pager.appendChild(link(n, String(n), 'blog-pager__num', '第 ' + n + ' 頁'));
+      }
+    });
+    if (cur < total) pager.appendChild(link(cur + 1, '下一頁', 'blog-pager__step', null));
+    pager.hidden = false;
+    if (cur > 1) document.title = document.title.replace(/^/, '第 ' + cur + ' 頁｜');
+  })();
+  </script>
   <script src="/assets/main.js?v=20260711b"></script>
 </body>
 </html>

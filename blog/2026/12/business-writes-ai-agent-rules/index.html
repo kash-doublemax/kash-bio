@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta property="og:type" content="article">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;500&family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=20261115c">
+  <link rel="alternate" type="application/rss+xml" title="陳誼峰 Kash 部落格" href="https://www.imkash.cc/feed.xml">
+<title>事業經營主管必看：AI 代理的紅線為什麼不能全推給 IT 寫</title>
+<link rel="canonical" href="https://www.imkash.cc/blog/2026/12/business-writes-ai-agent-rules/">
+<meta name="description" content="AI 代理的紅線丟給 IT 寫，出事時誰都講不清楚。業務與營運主管先用白話寫清操作範圍與例外，IT 再做技術護欄，並用可解釋日誌驗收。">
+<meta name="author" content="陳誼峰 Kash">
+<meta property="og:url" content="https://www.imkash.cc/blog/2026/12/business-writes-ai-agent-rules/">
+<meta property="og:site_name" content="陳誼峰 Kash">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://www.imkash.cc/assets/img/blog/2026-12-18-01.webp">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:description" content="AI 代理的紅線丟給 IT 寫，出事時誰都講不清楚。業務與營運主管先用白話寫清操作範圍與例外，IT 再做技術護欄，並用可解釋日誌驗收。">
+<meta property="og:title" content="事業經營主管必看：AI 代理的紅線為什麼不能全推給 IT 寫">
+<meta property="article:published_time" content="2026-12-18T06:00:00+08:00">
+<meta property="article:modified_time" content="2026-12-19T21:10:48+08:00">
+<meta property="article:author" content="https://www.imkash.cc/about.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="事業經營主管必看：AI 代理的紅線為什麼不能全推給 IT 寫">
+<meta name="twitter:description" content="AI 代理的紅線丟給 IT 寫，出事時誰都講不清楚。業務與營運主管先用白話寫清操作範圍與例外，IT 再做技術護欄，並用可解釋日誌驗收。">
+<meta name="twitter:image" content="https://www.imkash.cc/assets/img/blog/2026-12-18-01.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "事業經營主管必看：AI 代理的紅線為什麼不能全推給 IT 寫",
+  "description": "紅線丟給 IT 寫，出事時誰都講不清楚",
+  "image": ["https://www.imkash.cc/assets/img/blog/2026-12-18-01.webp", "https://www.imkash.cc/assets/img/blog/2026-12-18-01-4x5.webp"],
+  "datePublished": "2026-12-18T06:00:00+08:00",
+  "dateModified": "2026-12-19T21:10:48+08:00",
+  "author": {
+    "@type": "Person",
+    "name": "陳誼峰 Kash",
+    "jobTitle": "Principal Consultant & V.P.",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Merkle Taiwan（電通集團）"
+    },
+    "url": "https://www.imkash.cc/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "陳誼峰 Kash",
+    "url": "https://www.imkash.cc/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.imkash.cc/blog/2026/12/business-writes-ai-agent-rules/"
+  },
+  "inLanguage": "zh-Hant",
+  "keywords": [
+    "AI 代理治理",
+    "AI 代理",
+    "權責分工",
+    "組織治理"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://www.imkash.cc/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "部落格",
+      "item": "https://www.imkash.cc/blog.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "事業經營主管必看：AI 代理的紅線為什麼不能全推給 IT 寫",
+      "item": "https://www.imkash.cc/blog/2026/12/business-writes-ai-agent-rules/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "為什麼 AI 代理的規範不能全部交給 IT 部門制定？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "IT 擅長技術控管，但財務、營運與法遵主管才真正掌握商業現場的紅線與例外條件。必須由業務端先用白話定出規則，再交由 IT 轉成技術護欄。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "AI 代理上線前最實用的治理驗收標準是什麼？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "系統日誌須完整記錄每次請求、適用政策版本與處理結果；測試結案後，第一線服務台人員單憑紀錄就能向外部解釋原因，不必回頭詢問 AI 代理本身。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="nav__brand" href="/index.html">陳誼峰 <span>Kash</span></a>
+      <button class="nav__toggle" aria-label="開啟選單" aria-expanded="false" aria-controls="primary-nav"><span></span></button>
+      <ul class="nav__links" id="primary-nav">
+        <li><a href="/index.html">首頁</a></li>
+        <li><a href="/about.html">關於講師</a></li>
+        <li><a href="/speaking.html">演講與課程</a></li>
+        <li><a href="/courses.html">公開課程</a></li>
+        <li><a href="/events.html">活動剪影</a></li>
+        <li><a href="/proof.html">實績與見證</a></li>
+        <li><a href="/contact.html">聯絡邀課</a></li>
+        <li><a href="/ebooks.html">電子書下載</a></li>
+        <li><a href="/blog.html" class="is-active">部落格</a></li>
+        <li><a href="https://imkash.substack.com" target="_blank" rel="noopener">電子報</a></li>
+        <li class="nav__cta-mobile"><a class="btn btn-primary" href="/contact.html">邀請 Kash 演講</a></li>
+      </ul>
+      <div class="nav__cta"><a class="btn btn-primary" href="/contact.html">邀請 Kash 演講</a></div>
+    </div>
+  </header>
+
+  <main>
+    <article class="blog-post">
+      <div class="container">
+        <time class="blog-post__date" datetime="2026-12-18">2026年12月18日</time>
+        <h1>事業經營主管必看：AI 代理的紅線為什麼不能全推給 IT 寫</h1>
+        <p class="blog-post__subtitle">紅線丟給 IT 寫，出事時誰都講不清楚</p>
+        <img class="blog-post__hero blog-post__hero--portrait" style="width:min(100%,560px)" src="/assets/img/blog/2026-12-18-01-4x5.webp" alt="深色商務會議桌上放著一本打開的政策筆記本與發著微光的深色透明權限卡，暖金色檯燈從上方照亮右側桌面，畫面左側疊著金色大字標題">
+        <div class="blog-post__body">
+          <p>許多企業在導入 AI 代理時，最常見的卡點不是技術做不出來，而是出事之後沒人講得清為什麼會這樣運作。業務單位覺得這是系統工具，理應交給資訊部門管理；資訊團隊接手之後，卻根本不知道商業現場有哪些例外不能碰。<strong>我的判斷是，AI 代理的紅線必須由業務與營運主管用白話寫出來，IT 負責把這些規則做成技術護欄；把規範責任全推給 IT，出事時兩邊都講不清楚。</strong></p>
+          <h2>導入跑得比治理快，缺口出在權責分工</h2>
+          <p>近期一份涵蓋 697 位 AI 主管的調查顯示，已有 92% 的企業在至少一項商業流程中使用 AI，但真正建立正式治理框架的比例只有 41%，更有 44% 直言缺乏治理人才。這組數字反映的不是大家不重視風險，而是導入速度遠遠超過管理制度補齊的速度。</p>
+          <p>多數企業把治理當成純技術題，期待 IT 部門一次把資安、權限與商業合規全部包辦。但財務經理、營運主管與法遵負責人才是每天面對真實交易與客戶承諾的人，哪些條件能放行、哪些例外必須喊停，本來就只有業務端最清楚。</p>
+          <h2>上線前先用白話寫清三件事</h2>
+          <p>要把 AI 代理管住，不必一開始就寫出幾百頁的技術文件。工作流程擁有者只要回到日常業務判斷，先用白話寫清三件事。</p>
+          <p>（一）允許的操作範圍：代理可以碰哪些資料、能替團隊完成哪幾步動作，邊界在哪裡。 （二）明確的例外狀況：遇到金額超標、資料缺漏或特殊客訴時，什麼條件下必須停下來轉給真人處理。 （三）對應的政策版本：這些規則對應公司哪一份現行辦法，未來規則改動時由誰通知系統更新。</p>
+          <p>業務端把這三件事寫成清楚的日常語言，IT 才能據此設定權限與技術控制措施。順序反過來，工程師只能自己猜商業邏輯，最後寫出來的規則既卡死效率，又漏掉真正的風險。</p>
+          <h2>一條最實用的驗收標準</h2>
+          <p>系統上線前，除了記錄每一次請求、適用的政策版本與最終處理結果，我會建議加一條非常具體的驗收測試。測試階段結案後，請第一線服務台或客服人員只看系統日誌，試著向外部解釋這筆操作為什麼會成立。</p>
+          <p>如果工作人員單憑紀錄就能講清楚來龍去脈，完全不必回頭去問 AI 代理本身，這套治理才算過關。反之，只要連內部人員都得靠猜，面對客戶質疑或稽核審查時一定會手忙腳亂。</p>
+          <h2>結語</h2>
+          <p>技術能把規則鎖死，卻無法替主管決定公司願意承擔什麼風險。下一次團隊準備讓新的 AI 代理上線前，先別急著問 IT 做好了沒有，先問業務主管：這套流程的紅線和例外，你用白話寫下來了嗎？</p>
+        </div>
+        <nav class="blog-next" aria-label="文章導覽">
+          <span class="blog-next__label">下一篇</span>
+          <a href="/blog/2026/12/first-doubt-then-market-check/">顧問與事業經營主管必看：接到一個前景不明的新題目，為什麼先懷疑，再去研究市場</a>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">陳誼峰 <span>Kash</span></div>
+          <p>會算命的數據顧問<br>Merkle Taiwan 體驗科學副總經理</p>
+          <p class="footer__books">著作：《流量的秘密》《AI 轉型的溫度》</p>
+        </div>
+        <div>
+          <h4>網站導覽</h4>
+          <ul>
+            <li><a href="/index.html">首頁</a></li>
+            <li><a href="/about.html">關於講師</a></li>
+            <li><a href="/speaking.html">演講與課程</a></li>
+            <li><a href="/courses.html">公開課程</a></li>
+            <li><a href="/events.html">活動剪影</a></li>
+            <li><a href="/proof.html">實績與見證</a></li>
+            <li><a href="/contact.html">聯絡邀課</a></li>
+            <li><a href="/ebooks.html">電子書下載</a></li>
+            <li><a href="/blog.html">部落格</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>保持連結</h4>
+          <ul>
+            <li><a href="/contact.html#newsletter">訂閱電子報</a></li>
+            <li>聯絡 Email : <a href="mailto:kash.doublemax@gmail.com">kash.doublemax@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        © 2026 陳誼峰 Kash<span class="sep">｜</span>會算命的數據顧問<span class="sep">｜</span>DREAM · DO · DELIVER
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/main.js?v=20260711b"></script>
+</body>
+</html>
