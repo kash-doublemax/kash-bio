@@ -5,7 +5,14 @@
     <link>https://www.imkash.cc/blog.html</link>
     <description>陳誼峰 Kash 的部落格。AI、問題定義、客戶權限與顧問判斷。</description>
     <language>zh-Hant</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:10:51 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:10:58 +0800</lastBuildDate>
+    <item>
+      <title>事業經營主管必看：AI 代理下班還在跑，為什麼要先裝上計費錶與模型分級</title>
+      <link>https://www.imkash.cc/blog/2026/12/ai-agent-meter-and-tiers/</link>
+      <guid isPermaLink="true">https://www.imkash.cc/blog/2026/12/ai-agent-meter-and-tiers/</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0800</pubDate>
+      <description>AI 代理下班還在跑，單月 Token 可能暴增數倍。別拿最貴的大模型跑瑣事，先整合採購、按任務分級配模型，再建立 FinOps 計費追蹤。</description>
+    </item>
     <item>
       <title>事業經營主管必看：AI 代理的紅線為什麼不能全推給 IT 寫</title>
       <link>https://www.imkash.cc/blog/2026/12/business-writes-ai-agent-rules/</link>
