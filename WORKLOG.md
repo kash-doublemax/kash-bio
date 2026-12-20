@@ -2,6 +2,8 @@
 
 ## 2026-12-21
 
+日更工頭上站：`blog/2026/12/anxiety-driven-performance-burns-out-engine/`，來源 `cases/2026-12-21/15-靠焦慮和自責硬撐會燒壞引擎`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
+
 日更工頭上站：`blog/2026/12/tolerating-underperformers-drives-out-stars/`，來源 `cases/2026-12-21/14-對不適任者當爛好人會逼走骨幹`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
 
 日更工頭上站：`blog/2026/12/tiered-commission-traps-sales-teams/`，來源 `cases/2026-12-21/13-單一門檻逐級跳的業務獎金陷阱`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
