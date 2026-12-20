@@ -2,6 +2,8 @@
 
 ## 2026-12-21
 
+日更工頭上站：`blog/2026/12/leaving-before-bonus-time-cost/`，來源 `cases/2026-12-21/17-不等年終就走漏算的時間成本`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
+
 日更工頭上站：`blog/2026/12/build-cross-team-trust-while-employed/`，來源 `cases/2026-12-21/16-跨部門信任要趁在職存成弱關係`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
 
 日更工頭上站：`blog/2026/12/anxiety-driven-performance-burns-out-engine/`，來源 `cases/2026-12-21/15-靠焦慮和自責硬撐會燒壞引擎`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
