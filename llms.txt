@@ -16,6 +16,7 @@
 
 ## 部落格文章
 
+- [專案與業務主管必看：跨部門會議說自己「只是說話直」，為什麼其實是看人下菜碟](https://www.imkash.cc/blog/2026/12/bluntness-is-not-honesty/)
 - [事業經營主管必看：導入 AI 代理別只挑最強模型，為什麼要先看脈絡能不能帶著走](https://www.imkash.cc/blog/2026/12/keep-ai-context-portable/)
 - [主管必看：太習慣靠自己扛的人，坐上管理位後為什麼最不敢用職權](https://www.imkash.cc/blog/2026/12/self-reliant-managers-fear-authority/)
 - [資深工作者必看：年底寫下明年目標前，為什麼先改成三個小實驗比較容易走下去](https://www.imkash.cc/blog/2026/12/turn-yearly-goals-into-experiments/)
