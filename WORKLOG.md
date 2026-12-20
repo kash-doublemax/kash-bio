@@ -2,6 +2,8 @@
 
 ## 2026-12-21
 
+日更工頭上站：`blog/2026/12/tolerating-underperformers-drives-out-stars/`，來源 `cases/2026-12-21/14-對不適任者當爛好人會逼走骨幹`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
+
 日更工頭上站：`blog/2026/12/tiered-commission-traps-sales-teams/`，來源 `cases/2026-12-21/13-單一門檻逐級跳的業務獎金陷阱`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
 
 日更工頭上站：`blog/2026/12/daily-habits-beat-short-bursts/`，來源 `cases/2026-12-21/12-每天的小習慣勝過一時拚勁`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
