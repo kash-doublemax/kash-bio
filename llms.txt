@@ -16,6 +16,7 @@
 
 ## 部落格文章
 
+- [一個跨團隊的數據專案，怎麼把不同專長組成一個團隊](https://www.imkash.cc/blog/2026/12/building-one-team-across-expertise/)
 - [資深工作者必看：不等年終就走划不划算？為什麼只算月薪差額的人常漏算時間成本？](https://www.imkash.cc/blog/2026/12/leaving-before-bonus-time-cost/)
 - [資深工作者必看：別等離職前才加聯絡方式，為什麼跨部門信任要趁在職就存好？](https://www.imkash.cc/blog/2026/12/build-cross-team-trust-while-employed/)
 - [資深工作者必看：靠焦慮和自責硬撐出來的績效，為什麼撐不了長期戰局？](https://www.imkash.cc/blog/2026/12/anxiety-driven-performance-burns-out-engine/)
