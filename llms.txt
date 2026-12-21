@@ -16,6 +16,7 @@
 
 ## 部落格文章
 
+- [資深工作者必看：你用 AI 是在擴張思考，還是省略思考？先設這三個檢查點](https://www.imkash.cc/blog/2026/12/ai-expand-or-skip-thinking/)
 - [資深工作者必看：為了逃離討厭的主管就離職，為什麼常變成在懲罰自己？](https://www.imkash.cc/blog/2026/12/leaving-bad-boss-hurts-career/)
 - [顧問與業務主管必看：提案老是被打槍，為什麼要先問出老闆半夜睡不著的事？](https://www.imkash.cc/blog/2026/12/ask-what-keeps-owners-awake/)
 - [事業經營主管必看：部門用 AI 自建內部小工具，為什麼常像領養一隻免費小狗？](https://www.imkash.cc/blog/2026/12/ai-tools-maintenance-debt/)
