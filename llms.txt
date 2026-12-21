@@ -16,6 +16,7 @@
 
 ## 部落格文章
 
+- [顧問與業務主管必看：提案老是被打槍，為什麼要先問出老闆半夜睡不著的事？](https://www.imkash.cc/blog/2026/12/ask-what-keeps-owners-awake/)
 - [事業經營主管必看：部門用 AI 自建內部小工具，為什麼常像領養一隻免費小狗？](https://www.imkash.cc/blog/2026/12/ai-tools-maintenance-debt/)
 - [一個跨團隊的數據專案，怎麼把不同專長組成一個團隊](https://www.imkash.cc/blog/2026/12/building-one-team-across-expertise/)
 - [資深工作者必看：不等年終就走划不划算？為什麼只算月薪差額的人常漏算時間成本？](https://www.imkash.cc/blog/2026/12/leaving-before-bonus-time-cost/)
