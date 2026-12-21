@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta property="og:type" content="article">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;500&family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=20261115c">
+  <link rel="alternate" type="application/rss+xml" title="陳誼峰 Kash 部落格" href="https://www.imkash.cc/feed.xml">
+<title>事業經營主管必看：部門用 AI 自建內部小工具，為什麼常像領養一隻免費小狗？</title>
+<link rel="canonical" href="https://www.imkash.cc/blog/2026/12/ai-tools-maintenance-debt/">
+<meta name="description" content="做出來只要一個下午，真正花錢花人的，是之後天天要照顧的維運債">
+<meta name="author" content="陳誼峰 Kash">
+<meta property="og:url" content="https://www.imkash.cc/blog/2026/12/ai-tools-maintenance-debt/">
+<meta property="og:site_name" content="陳誼峰 Kash">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://www.imkash.cc/assets/img/blog/2026-12-22-02.webp">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:description" content="做出來只要一個下午，真正花錢花人的，是之後天天要照顧的維運債">
+<meta property="og:title" content="事業經營主管必看：部門用 AI 自建內部小工具，為什麼常像領養一隻免費小狗？">
+<meta property="article:published_time" content="2026-12-22T06:00:00+08:00">
+<meta property="article:modified_time" content="2026-12-22T07:29:17+08:00">
+<meta property="article:author" content="https://www.imkash.cc/about.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="事業經營主管必看：部門用 AI 自建內部小工具，為什麼常像領養一隻免費小狗？">
+<meta name="twitter:description" content="做出來只要一個下午，真正花錢花人的，是之後天天要照顧的維運債">
+<meta name="twitter:image" content="https://www.imkash.cc/assets/img/blog/2026-12-22-02.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "事業經營主管必看：部門用 AI 自建內部小工具，為什麼常像領養一隻免費小狗？",
+  "description": "做出來只要一個下午，真正花錢花人的，是之後天天要照顧的維運債",
+  "image": ["https://www.imkash.cc/assets/img/blog/2026-12-22-02.webp", "https://www.imkash.cc/assets/img/blog/2026-12-22-02-4x5.webp"],
+  "datePublished": "2026-12-22T06:00:00+08:00",
+  "dateModified": "2026-12-22T07:29:17+08:00",
+  "author": {
+    "@type": "Person",
+    "name": "陳誼峰 Kash",
+    "jobTitle": "Principal Consultant & V.P.",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Merkle Taiwan（電通集團）"
+    },
+    "url": "https://www.imkash.cc/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "陳誼峰 Kash",
+    "url": "https://www.imkash.cc/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.imkash.cc/blog/2026/12/ai-tools-maintenance-debt/"
+  },
+  "inLanguage": "zh-Hant",
+  "keywords": [
+    "AI 自建工具維運",
+    "AI 落地",
+    "內部小工具",
+    "維運債"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://www.imkash.cc/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "部落格",
+      "item": "https://www.imkash.cc/blog.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "事業經營主管必看：部門用 AI 自建內部小工具，為什麼常像領養一隻免費小狗？",
+      "item": "https://www.imkash.cc/blog/2026/12/ai-tools-maintenance-debt/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "為什麼部門用 AI 自建小工具容易出問題？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "因為做工具只花一個下午，但只要資料欄位變動、系統更新或原開發同仁離職，工具就會停擺，缺乏維護窗口與交接機制便會形成維運債。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "企業什麼情況適合自建 AI 工具，什麼情況該買商業軟體？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "拿 AI 做臨時原型或驗證流程卡點很划算；但只要牽涉核心客戶或財務資料，或需要團隊長期穩定依賴，就應把維護與資安責任納入總成本，優先評估成熟商業工具。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="nav__brand" href="/index.html">陳誼峰 <span>Kash</span></a>
+      <button class="nav__toggle" aria-label="開啟選單" aria-expanded="false" aria-controls="primary-nav"><span></span></button>
+      <ul class="nav__links" id="primary-nav">
+        <li><a href="/index.html">首頁</a></li>
+        <li><a href="/about.html">關於講師</a></li>
+        <li><a href="/speaking.html">演講與課程</a></li>
+        <li><a href="/courses.html">公開課程</a></li>
+        <li><a href="/events.html">活動剪影</a></li>
+        <li><a href="/proof.html">實績與見證</a></li>
+        <li><a href="/contact.html">聯絡邀課</a></li>
+        <li><a href="/ebooks.html">電子書下載</a></li>
+        <li><a href="/blog.html" class="is-active">部落格</a></li>
+        <li><a href="https://imkash.substack.com" target="_blank" rel="noopener">電子報</a></li>
+        <li class="nav__cta-mobile"><a class="btn btn-primary" href="/contact.html">邀請 Kash 演講</a></li>
+      </ul>
+      <div class="nav__cta"><a class="btn btn-primary" href="/contact.html">邀請 Kash 演講</a></div>
+    </div>
+  </header>
+
+  <main>
+    <article class="blog-post">
+      <div class="container">
+        <time class="blog-post__date" datetime="2026-12-22">2026年12月22日</time>
+        <h1>事業經營主管必看：部門用 AI 自建內部小工具，為什麼常像領養一隻免費小狗？</h1>
+        <p class="blog-post__subtitle">做出來只要一個下午，真正花錢花人的，是之後天天要照顧的維運債</p>
+        <img class="blog-post__hero blog-post__hero--portrait" style="width:min(100%,560px)" src="/assets/img/blog/2026-12-22-02-4x5.webp" alt="深夜辦公室深藍木桌上放著一只微光機械齒輪盒與整齊盤繞的線材，暖金色檯燈從右側打光">
+        <div class="blog-post__body">
+          <p>這陣子很多部門主管都很興奮，因為用 AI 寫程式的門檻變低了，一個下午就能拼出一個內部小工具，看起來連軟體月費都能省下來。我的判斷是，這件事最容易看錯的地方，在於把「做得出來」和「養得下去」混成同一件事。用 AI 自建內部小工具，其實很像領養一隻免費小狗，第一天帶回家很酷，過了幾週才發現，牠每天都要有人餵、有人清理、生病了要有人帶去看醫生。</p>
+          <h2>上線第一天最省錢，真正的帳單在後頭</h2>
+          <p>商業軟體公司之所以要養一整支工程團隊，從來不只是為了把功能寫出來，而是為了讓這套東西每天都能穩定跑下去。當一個部門自己用 AI 做出小工具，第一天的確很有成就感，但只要作業系統更新、資料格式微調，或是接軌的流程改了一個欄位，原本跑得好好的工具就可能突然停擺。</p>
+          <p>這時候問題就來了：當初寫出工具的同仁如果正在忙別的專案，或是已經離職，誰來接手修？我的判斷是，如果上線前沒有先講好誰負責維護、出錯怎麼處理，這個看似免費的小工具，最後只會變成公司裡沒人敢碰的維運債。</p>
+          <h2>越核心的資料，越不能省下資安與責任成本</h2>
+          <p>很多企業之所以願意繼續付費使用成熟的商業工具，並不是因為工程能力不夠，也不是做不出類似的介面，而是因為企業最怕的不是功能少一點，而是資料外洩或系統中斷。在資安風險越來越高的環境裡，付費買商業軟體，某種程度上是在把資安防護與穩定運作的責任，交給有專職團隊的廠商來扛。</p>
+          <p>如果只為了省下小額訂閱費，就把客戶名單、報價資料或內部營運數據，放進沒有權限控管、也沒有人定期檢查的自建小工具裡，一旦出事，代價遠高於原本省下來的軟體費用。這種風險平常看不見，等到真的出狀況才補救，往往已經來不及。</p>
+          <h2>決定自建或採購前，先過這三關</h2>
+          <p>我並不是反對團隊用 AI 自建工具，而是反對沒有邊界的自建。主管在點頭之前，可以先看三件事：這套工具碰不碰核心客戶與財務資料、做完之後有沒有指定固定的維護窗口、以及這件事到底是驗證想法的臨時原型，還是要給全公司長期依賴的正式系統。</p>
+          <p>我的判斷是，拿 AI 快速做原型、驗證流程卡點，非常划算；但只要打算讓團隊天天依賴、而且牽涉到重要資料，就該把維護成本、交接機制和資安責任一起算進帳裡。工具本身可以是免費的，但讓它長期不壞，從來都不是免費的。</p>
+        </div>
+        <nav class="blog-next" aria-label="文章導覽">
+          <span class="blog-next__label">下一篇</span>
+          <a href="/blog/2026/12/building-one-team-across-expertise/">一個跨團隊的數據專案，怎麼把不同專長組成一個團隊</a>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">陳誼峰 <span>Kash</span></div>
+          <p>會算命的數據顧問<br>Merkle Taiwan 體驗科學副總經理</p>
+          <p class="footer__books">著作：《流量的秘密》《AI 轉型的溫度》</p>
+        </div>
+        <div>
+          <h4>網站導覽</h4>
+          <ul>
+            <li><a href="/index.html">首頁</a></li>
+            <li><a href="/about.html">關於講師</a></li>
+            <li><a href="/speaking.html">演講與課程</a></li>
+            <li><a href="/courses.html">公開課程</a></li>
+            <li><a href="/events.html">活動剪影</a></li>
+            <li><a href="/proof.html">實績與見證</a></li>
+            <li><a href="/contact.html">聯絡邀課</a></li>
+            <li><a href="/ebooks.html">電子書下載</a></li>
+            <li><a href="/blog.html">部落格</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>保持連結</h4>
+          <ul>
+            <li><a href="/contact.html#newsletter">訂閱電子報</a></li>
+            <li>聯絡 Email : <a href="mailto:kash.doublemax@gmail.com">kash.doublemax@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        © 2026 陳誼峰 Kash<span class="sep">｜</span>會算命的數據顧問<span class="sep">｜</span>DREAM · DO · DELIVER
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/main.js?v=20260711b"></script>
+</body>
+</html>
