@@ -16,6 +16,7 @@
 
 ## 部落格文章
 
+- [事業經營主管必看：AI 時代團隊變小不是為了裁員，是協調成本決定組織該長多大](https://www.imkash.cc/blog/2026/12/coordination-cost-shapes-ai-teams/)
 - [事業經營主管必看：新業務還沒驗證客戶願不願意付錢，先算毛利與成本都是白算](https://www.imkash.cc/blog/2026/12/validate-willingness-to-pay-first/)
 - [想知道一個人站哪一邊，先看他靠什麼賺錢](https://www.imkash.cc/blog/2026/12/follow-how-they-get-paid/)
 - [沒有人一定要聽你的，跨集團的利害關係人怎麼對齊](https://www.imkash.cc/blog/2026/12/stakeholder-alignment-without-authority/)
