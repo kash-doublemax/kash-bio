@@ -2,6 +2,8 @@
 
 ## 2026-12-23
 
+日更工頭上站：`blog/2026/12/project-debrief-turns-experience-into-assets/`，來源 `cases/2026-12-23/04-結案沒覆盤經驗留不下來`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
+
 日更工頭上站：`blog/2026/12/align-vague-direction-first-draft/`，來源 `cases/2026-12-23/03-先交第一版草案對齊模糊指示`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
 
 日更工頭上站：`blog/2026/12/coordination-cost-shapes-ai-teams/`，來源 `cases/2026-12-23/02-協調成本決定AI時代團隊規模`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。

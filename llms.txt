@@ -16,6 +16,7 @@
 
 ## 部落格文章
 
+- [資深工作者必看：準時交差只證明你會聽話，結案後沒做覆盤，經驗根本留不下來](https://www.imkash.cc/blog/2026/12/project-debrief-turns-experience-into-assets/)
 - [主管與資深工作者必看：老闆交辦總是一句話帶過？先交第一版草案，勝過原地猜上意](https://www.imkash.cc/blog/2026/12/align-vague-direction-first-draft/)
 - [事業經營主管必看：AI 時代團隊變小不是為了裁員，是協調成本決定組織該長多大](https://www.imkash.cc/blog/2026/12/coordination-cost-shapes-ai-teams/)
 - [事業經營主管必看：新業務還沒驗證客戶願不願意付錢，先算毛利與成本都是白算](https://www.imkash.cc/blog/2026/12/validate-willingness-to-pay-first/)
