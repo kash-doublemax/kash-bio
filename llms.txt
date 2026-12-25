@@ -16,6 +16,7 @@
 
 ## 部落格文章
 
+- [跨部門主管必看：其他部門一直臨時插單，你設的是邊界，還是只是請求？](https://www.imkash.cc/blog/2026/12/set-boundaries-not-requests-work/)
 - [事業經營主管必看：AI 讓團隊每天省下 2 小時，主管沒重盤職掌與 KPI，省下來的只是空轉](https://www.imkash.cc/blog/2026/12/ai-saved-hours-redesign-kpis/)
 - [平台定位：數據是中性資產，先把數據中台顧好，再讓不同應用長在上面](https://www.imkash.cc/blog/2026/12/platform-positioning-neutral-data-asset/)
 - [資深工作者必看：準時交差只證明你會聽話，結案後沒做覆盤，經驗根本留不下來](https://www.imkash.cc/blog/2026/12/project-debrief-turns-experience-into-assets/)
