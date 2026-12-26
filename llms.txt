@@ -16,6 +16,7 @@
 
 ## 部落格文章
 
+- [事業經營主管必看：AI 寫初稿人負責審，為什麼團隊反而更累、新人更不會判斷？](https://www.imkash.cc/blog/2026/12/human-judgment-before-ai-review/)
 - [主管與資深工作者必看：專案還讓你跟、會議卻沒你說話的份？這不是臨時調整，是你的位置正在被換掉](https://www.imkash.cc/blog/2026/12/read-silent-replacement-signals/)
 - [資深工作者必看：主管不喜歡你沒關係，但你得說得出「離開這裡，誰還需要你」](https://www.imkash.cc/blog/2026/12/who-still-needs-you-after-leaving/)
 - [資深工作者必看：做過很多專案卻講不出代表作？經歷沒經過總結，永遠不會變經驗](https://www.imkash.cc/blog/2026/12/turn-project-history-into-playbook/)
