@@ -16,6 +16,7 @@
 
 ## 部落格文章
 
+- [業務與事業主管必看：業務很強卻愛搶資源、亂承諾客戶？留著這種人最貴的不是薪水](https://www.imkash.cc/blog/2026/12/toxic-top-performer-hidden-cost/)
 - [事業經營主管必看：怕設規範拖慢 AI？不定權限與退場機制，代理只會卡在測試](https://www.imkash.cc/blog/2026/12/ai-agent-governance-unlocks-launch/)
 - [零售與品牌經營主管必看：別把折扣包裝成會費，付費會員撐得住靠的是數據接住專屬服務](https://www.imkash.cc/blog/2026/12/paid-vip-needs-data-service/)
 - [業務與專案主管必看：升上主管還把時間花在自己衝業績，你只是掛著頭銜的超級員工](https://www.imkash.cc/blog/2026/12/manager-time-allocation-not-solo-sales/)
