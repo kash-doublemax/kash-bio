@@ -16,6 +16,7 @@
 
 ## 部落格文章
 
+- [資深工作者必看：還在位子上別只顧接任務，把主管的取捨邏輯收成資產](https://www.imkash.cc/blog/2026/12/capture-manager-tradeoff-logic/)
 - [業務主管與顧問必看：合作初期把預期拉太滿，後面兌現不了信任掉得更快](https://www.imkash.cc/blog/2026/12/overpromising-erodes-early-trust/)
 - [主管與專案經理必看：專案卡關時一直喊正向一點，只會讓團隊不敢講真話](https://www.imkash.cc/blog/2026/12/forced-positivity-silences-risk/)
 - [專案負責人與部門主管必看：跨部門卡住別急著怪對方，先核對自己的前提與交接](https://www.imkash.cc/blog/2026/12/check-assumptions-before-blaming/)
