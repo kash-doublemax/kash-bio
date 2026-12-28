@@ -1,5 +1,9 @@
 # 開發工作紀錄 Worklog
 
+## 2026-12-29
+
+日更工頭上站：`blog/2026/12/check-assumptions-before-blaming/`，來源 `cases/2026-12-29/01-跨部門卡住別急著貼標籤`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
+
 ## 2026-12-28
 
 日更工頭上站：`blog/2026/12/audience-architecture-four-decisions/`，來源 `cases/2026-12-28/06-HMN06-技術架構`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
