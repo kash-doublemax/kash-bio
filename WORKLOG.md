@@ -2,6 +2,8 @@
 
 ## 2026-12-28
 
+日更工頭上站：`blog/2026/12/audience-architecture-four-decisions/`，來源 `cases/2026-12-28/06-HMN06-技術架構`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
+
 日更工頭上站：`blog/2026/12/constant-criticism-workplace-boundaries/`，來源 `cases/2026-12-28/05-持續被否定時設定職場停損`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
 
 日更工頭上站：`blog/2026/12/turn-overlooked-projects-into-portfolio/`，來源 `cases/2026-12-28/04-跨部門難題整理成可帶走的作品`。列表只放主標與主視覺；文章頁含主標、副標與同一張主視覺。
