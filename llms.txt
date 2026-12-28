@@ -16,6 +16,7 @@
 
 ## 部落格文章
 
+- [業務主管與顧問必看：合作初期把預期拉太滿，後面兌現不了信任掉得更快](https://www.imkash.cc/blog/2026/12/overpromising-erodes-early-trust/)
 - [主管與專案經理必看：專案卡關時一直喊正向一點，只會讓團隊不敢講真話](https://www.imkash.cc/blog/2026/12/forced-positivity-silences-risk/)
 - [專案負責人與部門主管必看：跨部門卡住別急著怪對方，先核對自己的前提與交接](https://www.imkash.cc/blog/2026/12/check-assumptions-before-blaming/)
 - [事業經營主管必看：把瀏覽、互動、運動紀錄變成品牌用得上的受眾，數據架構中間要做哪幾個決定](https://www.imkash.cc/blog/2026/12/audience-architecture-four-decisions/)
