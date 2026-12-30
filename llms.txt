@@ -17,6 +17,7 @@
 ## 部落格文章
 
 - [上線只是出生：MVP 上線之後，為什麼真正的驗收才開始](https://www.imkash.cc/blog/2026/12/launch-is-only-the-beginning/)
+- [事業經營主管必看：模型龍頭一年換手四次，企業導入 AI 代理別綁死單一供應商](https://www.imkash.cc/blog/2026/12/avoid-locking-one-ai-vendor/)
 - [顧問在協作裡不只是 PM：像 Product Owner 一樣，帶領專案的執行節奏](https://www.imkash.cc/blog/2026/12/consultant-as-product-owner-rhythm/)
 - [主管與資深工作者必看：讓你每天累到虛脫的不是工時長，是和改不了的事硬扛](https://www.imkash.cc/blog/2026/12/stop-fighting-what-cannot-change/)
 - [資深工作者必看：還在位子上別只顧接任務，把主管的取捨邏輯收成資產](https://www.imkash.cc/blog/2026/12/capture-manager-tradeoff-logic/)
