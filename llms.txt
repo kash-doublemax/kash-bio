@@ -17,6 +17,7 @@
 ## 部落格文章
 
 - [上線只是出生：MVP 上線之後，為什麼真正的驗收才開始](https://www.imkash.cc/blog/2026/12/launch-is-only-the-beginning/)
+- [主管與資深工作者必看：每天滑兩小時覺得還好？加總一整週，你被吃掉整整一天](https://www.imkash.cc/blog/2026/12/weekly-total-reveals-lost-time/)
 - [資深工作者必看：年底只寫工作清單不夠，盤出「專案帳本」年資才算資產](https://www.imkash.cc/blog/2026/12/year-end-project-ledger/)
 - [顧問與業務主管必看：評估新業務別只聽簡報，先找業內人問完正反案例再拍板](https://www.imkash.cc/blog/2026/12/ask-insiders-for-both-sides/)
 - [主管必看：盯越緊團隊越摸魚，不是員工偷懶，是你把人當成本在防](https://www.imkash.cc/blog/2026/12/monitoring-treats-people-as-cost/)
