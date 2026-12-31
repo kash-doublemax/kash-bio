@@ -16,6 +16,7 @@
 
 ## 部落格文章
 
+- [給想做第一方數據的事業經營主管：先問誰需要、有沒有護城河](https://www.imkash.cc/blog/2026/12/first-party-data-before-you-start/)
 - [上線只是出生：MVP 上線之後，為什麼真正的驗收才開始](https://www.imkash.cc/blog/2026/12/launch-is-only-the-beginning/)
 - [主管與資深工作者必看：過去幫你成功的那套做法，為什麼往往是現在卡住你的原因](https://www.imkash.cc/blog/2026/12/past-success-can-block-you/)
 - [主管與資深工作者必看：每天滑兩小時覺得還好？加總一整週，你被吃掉整整一天](https://www.imkash.cc/blog/2026/12/weekly-total-reveals-lost-time/)
